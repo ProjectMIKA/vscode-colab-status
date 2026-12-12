@@ -31,6 +31,10 @@ export const GOOGLE_TOKENINFO_URI = "https://oauth2.googleapis.com/tokeninfo";
 export const DEFAULT_OAUTH_SCOPES: readonly string[] = [
   "openid",
   "https://www.googleapis.com/auth/userinfo.email",
+  // MIKA fork (0.2.2): the Colab API rejects identity-only tokens with HTTP 401
+  // ("check OAuth/ADC scopes"). Upstream shipped without the Colab scope.
+  "https://www.googleapis.com/auth/colaboratory",
+  "https://www.googleapis.com/auth/cloud-platform",
 ];
 
 export const SECRET_STORAGE_KEY = "colabStatus.oauthSession.v1";

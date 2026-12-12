@@ -2,6 +2,18 @@
 
 All notable changes to **Google Colab GPU Status** are documented in this file.
 
+## [0.2.2] - 2026-12-12 — ProjectMIKA fork
+
+### Fixed
+- Default OAuth sign-in scopes now include `https://www.googleapis.com/auth/colaboratory`
+  and `https://www.googleapis.com/auth/cloud-platform`. Upstream 0.2.1 requested only
+  `openid` + `userinfo.email`, so freshly signed-in tokens failed every Colab API call
+  with HTTP 401 ("Please sign in again or check OAuth/ADC scopes").
+
+### Changed
+- Forked under the `projectmika` publisher; display name "Google Colab GPU Status — MIKA Edition".
+- Built with the upstream production OAuth desktop client baked in (one-click sign-in preserved).
+
 ## [0.2.1] - 2026-11-19
 
 ### Changed

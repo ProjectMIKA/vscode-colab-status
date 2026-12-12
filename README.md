@@ -1,3 +1,14 @@
+# Google Colab GPU Status — MIKA Edition
+
+> **ProjectMIKA fork** of [dmitrysrtx/vscode-colab-status](https://github.com/dmitrysrtx/vscode-colab-status) (MIT license, `LICENSE` kept intact).
+> Changes vs upstream 0.2.1: default sign-in scopes now include
+> `https://www.googleapis.com/auth/colaboratory` + `cloud-platform` (the upstream
+> identity-only default made every Colab API call fail with HTTP 401 — "Please sign
+> in again or check OAuth/ADC scopes"), ProjectMIKA branding, version 0.2.2.
+> Sideload-only build — not published to any marketplace. Upstream README follows, unchanged.
+
+---
+
 # Google Colab GPU Status
 
 Monitor your **Google Colab** GPU/TPU/CPU runtimes, live **NVIDIA VRAM** usage, and **Compute Units (CU)** directly from the status bar in **VS Code**, **Google Antigravity IDE**, **Cursor**, **Windsurf**, and **VSCodium** — with one-click runtime provisioning, browser launch, and stop controls.

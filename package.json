@@ -1,18 +1,18 @@
 {
   "name": "colab-gpu-status",
-  "displayName": "Google Colab GPU Status",
+  "displayName": "Google Colab GPU Status — MIKA Edition",
   "description": "Native VS Code status bar extension for Google Colab: live GPU/VRAM metrics, Compute Units balance, and one-click GPU/TPU/CPU runtime provisioning and stop controls.",
-  "version": "0.2.1",
-  "publisher": "dmitrysrtx",
+  "version": "0.2.2",
+  "publisher": "projectmika",
   "license": "MIT",
   "icon": "media/icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/dmitrysrtx/vscode-colab-status.git"
+    "url": "https://github.com/ProjectMIKA/vscode-colab-status.git"
   },
-  "homepage": "https://github.com/dmitrysrtx/vscode-colab-status#readme",
+  "homepage": "https://github.com/ProjectMIKA/vscode-colab-status#readme",
   "bugs": {
-    "url": "https://github.com/dmitrysrtx/vscode-colab-status/issues"
+    "url": "https://github.com/ProjectMIKA/vscode-colab-status/issues"
   },
   "keywords": [
     "colab",
@@ -123,7 +123,9 @@
           },
           "default": [
             "openid",
-            "https://www.googleapis.com/auth/userinfo.email"
+            "https://www.googleapis.com/auth/userinfo.email",
+            "https://www.googleapis.com/auth/colaboratory",
+            "https://www.googleapis.com/auth/cloud-platform"
           ],
           "description": "OAuth 2.0 scopes requested during Google Sign In."
         },
