@@ -168,12 +168,19 @@ export function activate(context: vscode.ExtensionContext): void {
 
     if (view.background === "error") {
       item.backgroundColor = new vscode.ThemeColor("statusBarItem.errorBackground");
+      item.color = undefined;
     } else if (view.background === "warning") {
       item.backgroundColor = new vscode.ThemeColor("statusBarItem.warningBackground");
+      item.color = undefined;
+    } else if (view.background === "disconnected") {
+      item.backgroundColor = new vscode.ThemeColor(
+        "colabStatus.disconnectedBadgeBackground"
+      );
+      item.color = new vscode.ThemeColor("colabStatus.disconnectedBadgeForeground");
     } else {
       item.backgroundColor = undefined;
+      item.color = undefined;
     }
-    item.color = undefined;
   }
 
   async function fetchOptionalCcu(): Promise<CcuInfo | undefined> {

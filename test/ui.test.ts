@@ -60,7 +60,7 @@ test("formatStatusPresentation renders disconnected state with Compute Units and
   });
 
   assert.equal(view.text, "$(debug-disconnect) Colab: Disconnected");
-  assert.equal(view.background, "error");
+  assert.equal(view.background, "disconnected");
   assert.match(view.tooltipMarkdown, /Compute Units: `88\.25 CU`/);
   assert.match(view.tooltipMarkdown, /T4 \(15G\)/);
   assert.match(view.tooltipMarkdown, /TPU v5e-1/);
@@ -77,4 +77,16 @@ test("formatStatusPresentation renders unauthenticated state", () => {
   assert.equal(view.background, "warning");
   assert.match(view.tooltipMarkdown, /command:colabStatus\.signIn/);
   assert.ok(ALLOWED_TOOLTIP_COMMANDS.includes("colabStatus.signIn"));
+});
+
+
+test("formatStatusPresentation keeps real error state red", () => {
+  const view = formatStatusPresentation({
+    kind: "error",
+    message: "boom",
+  });
+
+  assert.equal(view.text, "$(error) Colab: Error");
+  assert.equal(view.background, "error");
+  assert.match(view.tooltipMarkdown, /Retry/);
 });

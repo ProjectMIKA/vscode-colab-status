@@ -2,6 +2,15 @@
 
 All notable changes to **Google Colab GPU Status** are documented in this file.
 
+## [0.2.3] - 2026-12-14
+
+### Changed
+- The idle "Colab: Disconnected" badge no longer renders in alarm-red. It now uses a
+  contributed, themeable color pair (`colabStatus.disconnectedBadgeBackground` /
+  `colabStatus.disconnectedBadgeForeground`) that defaults to terminal-green on dark
+  themes. Disconnected is a normal idle state, not an error. True `error` states keep
+  the red `statusBarItem.errorBackground`.
+
 ## [0.2.2] - 2026-12-12 — ProjectMIKA fork
 
 ### Fixed

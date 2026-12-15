@@ -16,7 +16,7 @@ export const ALLOWED_TOOLTIP_COMMANDS: readonly string[] = [
   "colabStatus.openSettings",
 ];
 
-export type StatusBackground = "none" | "warning" | "error";
+export type StatusBackground = "none" | "warning" | "error" | "disconnected";
 
 export type ExtensionStatusState =
   | {
@@ -182,7 +182,7 @@ export function formatStatusPresentation(
 
     return {
       text: "$(debug-disconnect) Colab: Disconnected",
-      background: "error",
+      background: "disconnected",
       tooltipMarkdown: lines.join("\n\n"),
     };
   }

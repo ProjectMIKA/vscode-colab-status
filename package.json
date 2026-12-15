@@ -2,7 +2,7 @@
   "name": "colab-gpu-status",
   "displayName": "Google Colab GPU Status — MIKA Edition",
   "description": "Native VS Code status bar extension for Google Colab: live GPU/VRAM metrics, Compute Units balance, and one-click GPU/TPU/CPU runtime provisioning and stop controls.",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "publisher": "projectmika",
   "license": "MIT",
   "icon": "media/icon.png",
@@ -181,6 +181,26 @@
             }
           }
         ]
+      }
+    ],
+    "colors": [
+      {
+        "id": "colabStatus.disconnectedBadgeBackground",
+        "description": "Status bar badge background while no Colab runtime is active (calm idle state, defaults to terminal-green on dark themes; override via workbench.colorCustomizations).",
+        "defaults": {
+          "dark": "#005500",
+          "light": "#a8d8a8",
+          "highContrast": "#004400"
+        }
+      },
+      {
+        "id": "colabStatus.disconnectedBadgeForeground",
+        "description": "Status bar badge foreground while no Colab runtime is active.",
+        "defaults": {
+          "dark": "#00ff00",
+          "light": "#0b3d0b",
+          "highContrast": "#ffffff"
+        }
       }
     ]
   },
